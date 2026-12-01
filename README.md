@@ -1,168 +1,66 @@
-<!-- ===================== HEADER ===================== -->
+<!-- Última revisão: 2026-12-01. Revisar quando: mudar de cargo ou projeto, publicar um novo projeto de dados. -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Allan%20Max&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Dados%20%7C%20Backend%20%7C%20Automa%C3%A7%C3%A3o&descSize=18&descAlignY=58"/>
+  <img src="assets/banner.svg" width="100%" alt="Allan Max, Engenheiro de Dados Jr na Capgemini, em Recife">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/allan-max-jrl/">
-    <img src="https://img.shields.io/badge/LinkedIn-Allan%20Max-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:allanjlima4@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 👨‍💻 Sobre mim
-
-Estudante de **Análise e Desenvolvimento de Sistemas na CESAR School**, pelo programa **Embarque Digital**, e Técnico em **Eletrônica pelo IFPE**.
-
-Atualmente atuo como **Estagiário de Ciência de Dados no IMIP**.
-
-Meu foco está em **Dados, Backend e Automação**, desenvolvendo soluções para transformar processos e problemas reais em software.
-
----
-
-## 🧰 Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,django,nextjs,nodejs,postgresql,prisma,docker,git,github,vscode"/>
+  <a href="https://www.linkedin.com/in/allan-max-jrl/"><img src="https://img.shields.io/badge/LinkedIn-allan--max--jrl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:allanjlima4@gmail.com"><img src="https://img.shields.io/badge/E--mail-allanjlima4-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/ADS-CESAR%20School-1A1240?style=for-the-badge" alt="ADS na CESAR School">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAX-742774?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+  Engenheiro de Dados Jr na <b>Capgemini</b>, com foco em <b>Databricks</b>.<br>
+  Antes, Ciência de Dados no <b>IMIP</b>, com SQL, Python e Power BI.
 </p>
 
----
+## 🧰 Stack
 
-## 🚀 Projetos em destaque
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,java,spring,ts,nextjs,nodejs,docker,aws,git,vscode&perline=11" alt="Python, PostgreSQL, Java, Spring, TypeScript, Next.js, Node.js, Docker, AWS, Git e VS Code">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square&logo=delta&logoColor=white" alt="Delta Lake">
+  <img src="https://img.shields.io/badge/Unity%20Catalog-1B3139?style=flat-square" alt="Unity Catalog">
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logoColor=white" alt="Azure">
+  <img src="https://img.shields.io/badge/Amazon%20SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white" alt="Amazon SQS">
+  <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda">
+</p>
+
+## 🚀 Projetos
+
+<p align="center">
+  <a href="https://github.com/AllanMax-dev/AllanMax-dev/tree/meu-perfil/clickfenix"><img src="assets/projetos/fenix.svg" width="70%" alt="ClickFênix: sistema de gestão multiempresa com Django, PostgreSQL e HTMX"></a>
+</p>
 
 <table>
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🏥 Sistema Hospitalar</h3>
-
-<p align="center">
-  Aplicação web para gerenciamento de
-  <b>pacientes, médicos e consultas</b>,
-  utilizando operações CRUD com Django.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/CaioAmorim-dev/django-hospital-crud">
-    <b>🔗 Ver projeto</b>
-  </a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🧾 Automação de Cupons</h3>
-
-<p align="center">
-  Automação criada para otimizar a
-  <b>emissão de NFC-e no GestãoClick</b>,
-  reduzindo tarefas manuais e erros operacionais.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-</p>
-
-<p align="center">
-  🔒 <b>Projeto privado</b>
-</p>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🚚 Automação de Fretes</h3>
-
-<p align="center">
-  Solução que interpreta
-  <b>fotos e planilhas de fretes</b>
-  e automatiza lançamentos no GestãoClick com validações preventivas.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tesseract.js-5A4FCF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SheetJS-217346?style=flat-square"/>
-</p>
-
-<p align="center">
-  🔒 <b>Projeto privado</b>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">💰 Controle Financeiro</h3>
-
-<p align="center">
-  Aplicação full-stack para gerenciamento de
-  <b>contas, receitas, despesas, transferências e planejamento financeiro</b>.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AllanMax-dev/controle-financeiro-pessoal">
-    <b>🔗 Ver projeto</b>
-  </a>
-</p>
-
-</td>
-
-</tr>
+  <tr>
+    <td><a href="https://github.com/AllanMax-dev/Bootcamp-Databricks-Capgemini"><img src="assets/projetos/databricks.svg" alt="Databricks Challenge: pipeline de dados no Azure Databricks"></a></td>
+    <td><a href="https://github.com/AllanMax-dev/rota-vital-mensageria"><img src="assets/projetos/mensageria.svg" alt="Rota Vital mensageria: fila de guias com Amazon SQS"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/AllanMax-dev/rota-vital-serverless"><img src="assets/projetos/serverless.svg" alt="Rota Vital serverless: função com AWS SAM e Lambda"></a></td>
+    <td><a href="https://github.com/AllanMax-dev/controle-financeiro-pessoal"><img src="assets/projetos/financeiro.svg" alt="Controle financeiro: app full stack com Next.js e PostgreSQL"></a></td>
+  </tr>
 </table>
 
----
-
-## 🎯 Áreas de interesse
+## 📊 GitHub em números
 
 <p align="center">
-
-`Backend Development` • `Data & Analytics` • `Business Intelligence` • `Automação` • `Engenharia de Software`
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AllanMax-dev&show_icons=true&hide_border=true&count_private=true&locale=pt-br&bg_color=0E1528&title_color=FFB547&icon_color=5B8CFF&text_color=C9D4EA&rank_icon=github" alt="Estatísticas do GitHub de AllanMax-dev">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AllanMax-dev&layout=compact&hide=html,css&langs_count=6&hide_border=true&locale=pt-br&bg_color=0E1528&title_color=FFB547&text_color=C9D4EA" alt="Linguagens mais usadas por AllanMax-dev">
 </p>
 
----
+## 🧭 Trajetória
 
-<p align="center">
-  <b>📍 Recife, Pernambuco</b>
-  <br>
-  <sub>Construindo soluções com dados, código e automação.</sub>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/>
-</p>
+<table>
+  <tr><td>💼 <b>Capgemini</b></td><td>Engenheiro de Dados Jr, desde out/2026</td></tr>
+  <tr><td>🏥 <b>IMIP</b></td><td>Estágio em Ciência de Dados, abr a out/2026</td></tr>
+  <tr><td>🏙️ <b>Porto Digital + Capgemini</b></td><td>Residência em ServiceNow, jan a jul/2026</td></tr>
+  <tr><td>🎓 <b>CESAR School</b></td><td>Análise e Desenvolvimento de Sistemas</td></tr>
+</table>

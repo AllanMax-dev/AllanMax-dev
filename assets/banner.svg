@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Allan Max, Engenheiro de Dados Jr na Capgemini</title>
+  <desc id="d">Banner com o nome Allan Max e uma janela de editor executando uma consulta SQL.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1240"/>
+      <stop offset="0.55" stop-color="#14204A"/>
+      <stop offset="1" stop-color="#0A3550"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9CC2FF"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5B8CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB547" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFB547" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="380" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 17px; }
+    .ln { fill: #5D6B8A; }
+    .kw { fill: #FF8FB1; font-weight: 700; }
+    .fn { fill: #FFB547; }
+    .id { fill: #E6EDF7; }
+    .st { fill: #8BE3C0; }
+    .line { opacity: 0; animation: show 8s ease-out infinite; }
+    .l2 { animation-delay: 0.4s; } .l3 { animation-delay: 0.8s; } .l4 { animation-delay: 1.2s; } .l5 { animation-delay: 2s; }
+    @keyframes show { 0% { opacity: 0; transform: translateX(-8px); } 6%, 90% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; opacity: 1; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <circle cx="180" cy="60" r="260" fill="url(#glowA)"/>
+    <circle cx="1080" cy="360" r="240" fill="url(#glowB)"/>
+  </g>
+
+  <g class="sans">
+    <text x="70" y="150" font-size="76" font-weight="800" fill="url(#nameGrad)" letter-spacing="-2">Allan Max</text>
+    <text x="72" y="202" font-size="28" font-weight="600" fill="#FFB547">Engenheiro de Dados Jr</text>
+    <text x="72" y="240" font-size="20" fill="#C9D4EA">Capgemini, em Recife</text>
+    <g transform="translate(72 276)">
+      <rect width="132" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="66" y="25" font-size="16" font-weight="600" fill="#E6EDF7" text-anchor="middle">Databricks</text>
+      <rect x="144" width="70" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="179" y="25" font-size="16" font-weight="600" fill="#E6EDF7" text-anchor="middle">SQL</text>
+      <rect x="226" width="96" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="274" y="25" font-size="16" font-weight="600" fill="#E6EDF7" text-anchor="middle">Python</text>
+    </g>
+  </g>
+
+  <g transform="translate(610 62)">
+    <rect width="530" height="256" rx="14" fill="#0D1428" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <path d="M0 14a14 14 0 0 1 14-14h502a14 14 0 0 1 14 14v26H0z" fill="#FFFFFF" fill-opacity="0.06"/>
+    <circle cx="22" cy="20" r="6" fill="#FF6B6B"/>
+    <circle cx="42" cy="20" r="6" fill="#FFB547"/>
+    <circle cx="62" cy="20" r="6" fill="#4CD38A"/>
+    <text x="265" y="26" class="sans" font-size="14" fill="#8C9AB8" text-anchor="middle">consulta.sql</text>
+
+    <g class="mono" transform="translate(24 0)">
+      <text class="line l1" y="84"><tspan class="ln">1  </tspan><tspan class="kw">SELECT</tspan><tspan class="id"> cliente, </tspan><tspan class="fn">SUM</tspan><tspan class="id">(valor) </tspan><tspan class="kw">AS</tspan><tspan class="id"> total</tspan></text>
+      <text class="line l2" y="116"><tspan class="ln">2  </tspan><tspan class="kw">FROM</tspan><tspan class="id"> pedidos</tspan></text>
+      <text class="line l3" y="148"><tspan class="ln">3  </tspan><tspan class="kw">WHERE</tspan><tspan class="id"> ano = </tspan><tspan class="st">2026</tspan></text>
+      <text class="line l4" y="180"><tspan class="ln">4  </tspan><tspan class="kw">GROUP BY</tspan><tspan class="id"> cliente;</tspan><tspan class="cursor id">▍</tspan></text>
+      <g class="line l5">
+        <rect x="-4" y="202" width="486" height="36" rx="8" fill="#4CD38A" fill-opacity="0.12"/>
+        <text x="10" y="226" class="st">✓ consulta executada</text>
+      </g>
+    </g>
+  </g>
+</svg>
