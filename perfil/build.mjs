@@ -7,7 +7,7 @@ import cfg from './config.mjs'
 
 const here = (p) => new URL(p, import.meta.url)
 const json = (p) => JSON.parse(readFileSync(here(p), 'utf8'))
-const photo = json('./photo.json')
+const photo = readFileSync(here('./foto.jpg')).toString('base64')
 const icons = json('./icons.json')
 
 // ---------- dados ----------
@@ -89,7 +89,7 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 .on{animation:on ${LOOP}s linear infinite both}
 @keyframes on{0%{opacity:0}2%,84%{opacity:1}87%,100%{opacity:0}}
 ${css}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.noise{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.noise,.cover{opacity:0}}
 </style>
 <rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.bg}" stroke="${t.border}"/>
 ${body}
@@ -108,21 +108,19 @@ const FONT = { // só as letras usadas no nome
   X: ['10001', '10001', '01010', '00100', '01010', '10001', '10001'],
 }
 
-function header(t, mode) {
+function header(t) {
   const rand = rng('header')
   let out = '', empty = ''
 
-  // foto 40x40
-  const lit = new Map()
-  photo.forEach((row, y) => [...row].forEach((v, x) => {
-    const d = sq(24 + x * 6.5, 22 + y * 6.5, 5.6)
-    empty += d
-    if (v === '.') return
-    const level = mode === 'dark' ? +v : 8 - +v
-    put(lit, `${Math.min(23, Math.floor(y / 2 + rand() * 4))}|${level}`, d)
-  }))
-  out += `<path d="${empty}" fill="${t.empty}"/>`
-  for (const [k, d] of lit) { const [b, l] = k.split('|'); out += `<path class="on" d="${d}" fill="${t.ramp[l]}"${at(b * 0.09)}/>` }
+  // foto real, revelada por blocos que somem em ordem aleatória
+  const covers = new Map()
+  for (let y = 0; y < 13; y++) for (let x = 0; x < 13; x++) {
+    put(covers, `${Math.floor(y * 0.8 + rand() * 9)}|${Math.floor(rand() * 5)}`, `M${24 + x * 20} ${22 + y * 20}h20.3v20.3h-20.3z`)
+  }
+  out += `<clipPath id="f"><rect x="24" y="22" width="260" height="260" rx="12"/></clipPath><g clip-path="url(#f)">` +
+    `<image x="24" y="22" width="260" height="260" href="data:image/jpeg;base64,${photo}"/>`
+  for (const [k, d] of covers) { const [b, l] = k.split('|'); out += `<path class="cover" d="${d}" fill="${t.ramp[l]}"${at(0.2 + b * 0.1)}/>` }
+  out += `</g><rect x="24" y="22" width="260" height="260" rx="12" fill="none" stroke="${t.accent}" stroke-width="2"/>`
 
   // nome: começa como gráfico aleatório, depois acendem as letras
   const cols = 42, rows = 17, nx = 312, on = new Set()
@@ -145,7 +143,8 @@ function header(t, mode) {
   out += text(nx, 254, cfg.headline, { size: 13.5, fill: t.text, weight: 700, cls: 'on', delay: 2.8 })
   out += `<g class="on"${at(3.1)}><path d="${sq(nx, 267, 8)}" fill="${t.accent}"/>${text(nx + 16, 275, cfg.location, { size: 12, fill: t.muted })}</g>`
   return card(t, 840, 304, `${cfg.name.join(' ')}. ${cfg.headline}. ${cfg.location}`, out,
-    `.noise{animation:noise ${LOOP}s linear infinite both}@keyframes noise{0%{opacity:0}1%,9%{opacity:1}14%,100%{opacity:0}}`)
+    `.noise{animation:noise ${LOOP}s linear infinite both}@keyframes noise{0%{opacity:0}1%,9%{opacity:1}14%,100%{opacity:0}}
+.cover{animation:cover ${LOOP}s linear infinite both}@keyframes cover{0%{opacity:1}2%,84%{opacity:0}87%,100%{opacity:1}}`)
 }
 
 function about(t) {
@@ -191,7 +190,7 @@ function stats(t) {
     `.drop{animation:drop ${LOOP}s ease-in infinite both}@keyframes drop{0%{opacity:0;transform:translateY(-60px)}3%,84%{opacity:1;transform:none}87%,100%{opacity:0;transform:none}}`)
 }
 
-function languages(t, mode) {
+function languages(t) {
   const list = data.languages.filter((l) => !cfg.hideLanguages.includes(l.name) && l.size > 0)
   const total = list.reduce((a, l) => a + l.size, 0) || 1
   let shown = list
@@ -200,12 +199,11 @@ function languages(t, mode) {
   const parts = shown.map((l) => ({ ...l, pct: (l.size / total) * 100, n: Math.floor((l.size / total) * 100) }))
   let left = parts.length ? 100 - parts.reduce((a, p) => a + p.n, 0) : 0
   for (const p of [...parts].sort((a, b) => (b.pct % 1) - (a.pct % 1))) if (left-- > 0) p.n++
-  const shade = mode === 'dark' ? [4, 6, 8, 2, 7, 0] : [4, 6, 8, 2, 7, 0]
   let out = heading(t, 'linguagens', '1 quadrado = 1%'), i = 0
   parts.forEach((p, li) => {
-    for (let k = 0; k < p.n; k++, i++) out += `<path class="on" d="${sq(26 + (i % 10) * 19, 48 + Math.floor(i / 10) * 19, 16.5)}" fill="${t.ramp[shade[li]]}"${at(0.2 + i * 0.03)}/>`
+    for (let k = 0; k < p.n; k++, i++) out += `<path class="on" d="${sq(26 + (i % 10) * 19, 48 + Math.floor(i / 10) * 19, 16.5)}" fill="${t.ramp[t.langs[li]]}"${at(0.2 + i * 0.03)}/>`
     const y = 66 + li * 32
-    out += `<g class="on"${at(0.3 + i * 0.03)}><path d="${sq(238, y - 9, 10)}" fill="${t.ramp[shade[li]]}"/>` + text(256, y, p.name, { size: 12, fill: t.text }) +
+    out += `<g class="on"${at(0.3 + i * 0.03)}><path d="${sq(238, y - 9, 10)}" fill="${t.ramp[t.langs[li]]}"/>` + text(256, y, p.name, { size: 12, fill: t.text }) +
       text(392, y, `${p.pct.toFixed(1).replace('.', ',')}%`, { size: 12, fill: t.muted, anchor: 'end' }) + '</g>'
   })
   return card(t, 416, 260, `Linguagens: ${parts.map((p) => `${p.name} ${p.pct.toFixed(1)}%`).join(', ')}`, out)
@@ -295,7 +293,7 @@ for (const [mode, t] of Object.entries(cfg.themes)) {
   const dir = here(`../assets/cards/${mode}/`)
   mkdirSync(dir, { recursive: true })
   const files = {
-    header: header(t, mode), sobre: about(t), stack: stack(t, mode), stats: stats(t), linguagens: languages(t, mode), sequencia: streak(t), rodape: footer(t),
+    header: header(t), sobre: about(t), stack: stack(t, mode), stats: stats(t), linguagens: languages(t), sequencia: streak(t), rodape: footer(t),
     ...Object.fromEntries(cfg.projects.map((p, i) => [`projeto-${p.file}`, project(t, p, i === 0)])),
     ...Object.fromEntries(cfg.links.map(([k, l]) => [`link-${k}`, link(t, k, l)])),
   }

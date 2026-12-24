@@ -37,15 +37,18 @@ export default {
 
   links: [['linkedin', 'LinkedIn'], ['github', 'GitHub'], ['gmail', 'E-mail']],
 
-  // ramp: do quadrado mais fraco ao mais forte
+  // Paleta inspirada na Capgemini: azul #0070AD, ciano #12ABDB e roxo #2B0A3D
+  // ramp: do quadrado mais fraco ao mais forte. langs: posições da ramp usadas nas linguagens
   themes: {
     dark: {
-      bg: '#140a0b', border: '#2b1416', empty: '#241113', tile: '#1f1012', text: '#ffffff', muted: '#a98f90', accent: '#f8312f',
-      ramp: ['#4a1012', '#6b1416', '#8f191b', '#b51f20', '#dc2827', '#f8443f', '#ff746c', '#ff9f97', '#ffc9c3'],
+      bg: '#1a0826', border: '#3d1a55', empty: '#2b1140', tile: '#270e39', text: '#ffffff', muted: '#b3a3c4', accent: '#12abdb',
+      ramp: ['#0b3f66', '#00588a', '#0070ad', '#0a8ec6', '#12abdb', '#43c1e6', '#78d5ef', '#a8e6f6', '#d6f4fb'],
+      langs: [2, 4, 7, 0, 5, 1],
     },
     light: {
-      bg: '#fdf1ea', border: '#efd9cf', empty: '#f1e0d9', tile: '#f6e5de', text: '#1c1011', muted: '#7d6463', accent: '#d9151a',
-      ramp: ['#f3c4bb', '#eda59b', '#e6847b', '#de5f58', '#d63a37', '#c51e20', '#a81418', '#860f13', '#600a0e'],
+      bg: '#f4f9fc', border: '#d0e2ee', empty: '#e0ebf3', tile: '#e8f1f7', text: '#2b0a3d', muted: '#655a73', accent: '#0070ad',
+      ramp: ['#b9e3f2', '#8bd2ea', '#4fbfe0', '#12abdb', '#0a8dc4', '#0070ad', '#005a8c', '#4c2468', '#2b0a3d'],
+      langs: [5, 3, 8, 1, 7, 0],
     },
   },
 }
