@@ -1,66 +1,46 @@
-<!-- Última revisão: 2026-12-01. Revisar quando: mudar de cargo ou projeto, publicar um novo projeto de dados. -->
+<!-- Cartões gerados por perfil/build.mjs. Textos e cores: perfil/config.mjs. Revisar quando: mudar de cargo ou projeto, publicar um novo projeto de dados. -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Allan Max, Engenheiro de Dados Jr na Capgemini, em Recife">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/header.svg"><img src="assets/cards/light/header.svg" width="100%" alt="Allan Max, Engenheiro de Dados Jr na Capgemini, com foco em Databricks. Recife, Brasil"></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/allan-max-jrl/"><img src="https://img.shields.io/badge/LinkedIn-allan--max--jrl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:allanjlima4@gmail.com"><img src="https://img.shields.io/badge/E--mail-allanjlima4-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/ADS-CESAR%20School-1A1240?style=for-the-badge" alt="ADS na CESAR School">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/sobre.svg"><img src="assets/cards/light/sobre.svg" width="100%" alt="Sobre: Engenheiro de Dados Jr na Capgemini desde out/2026. Antes, estágio em Ciência de Dados no IMIP e residência em ServiceNow no Porto Digital com a Capgemini. ADS na CESAR School"></picture>
 </p>
 
 <p align="center">
-  Engenheiro de Dados Jr na <b>Capgemini</b>, com foco em <b>Databricks</b>.<br>
-  Antes, Ciência de Dados no <b>IMIP</b>, com SQL, Python e Power BI.
-</p>
-
-## 🧰 Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,java,spring,ts,nextjs,nodejs,docker,aws,git,vscode&perline=11" alt="Python, PostgreSQL, Java, Spring, TypeScript, Next.js, Node.js, Docker, AWS, Git e VS Code">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/stack.svg"><img src="assets/cards/light/stack.svg" width="100%" alt="Stack: Databricks, Delta Lake, Python, PostgreSQL, Power BI, Azure, AWS, Lambda, Amazon SQS, Docker, Git, Java, Spring, TypeScript, Next.js e Node.js"></picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square&logo=delta&logoColor=white" alt="Delta Lake">
-  <img src="https://img.shields.io/badge/Unity%20Catalog-1B3139?style=flat-square" alt="Unity Catalog">
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/Amazon%20SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white" alt="Amazon SQS">
-  <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/stats.svg"><img src="assets/cards/light/stats.svg" width="49%" alt="Commits, PRs, issues, stars e repositórios no GitHub"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/linguagens.svg"><img src="assets/cards/light/linguagens.svg" width="49%" alt="Linguagens mais usadas"></picture>
 </p>
-
-## 🚀 Projetos
 
 <p align="center">
-  <a href="https://github.com/AllanMax-dev/AllanMax-dev/tree/meu-perfil/clickfenix"><img src="assets/projetos/fenix.svg" width="70%" alt="ClickFênix: sistema de gestão multiempresa com Django, PostgreSQL e HTMX"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/sequencia.svg"><img src="assets/cards/light/sequencia.svg" width="100%" alt="Um ano de contribuições, com a maior sequência em destaque"></picture>
 </p>
-
-<table>
-  <tr>
-    <td><a href="https://github.com/AllanMax-dev/Bootcamp-Databricks-Capgemini"><img src="assets/projetos/databricks.svg" alt="Databricks Challenge: pipeline de dados no Azure Databricks"></a></td>
-    <td><a href="https://github.com/AllanMax-dev/rota-vital-mensageria"><img src="assets/projetos/mensageria.svg" alt="Rota Vital mensageria: fila de guias com Amazon SQS"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/AllanMax-dev/rota-vital-serverless"><img src="assets/projetos/serverless.svg" alt="Rota Vital serverless: função com AWS SAM e Lambda"></a></td>
-    <td><a href="https://github.com/AllanMax-dev/controle-financeiro-pessoal"><img src="assets/projetos/financeiro.svg" alt="Controle financeiro: app full stack com Next.js e PostgreSQL"></a></td>
-  </tr>
-</table>
-
-## 📊 GitHub em números
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AllanMax-dev&show_icons=true&hide_border=true&count_private=true&locale=pt-br&bg_color=0E1528&title_color=FFB547&icon_color=5B8CFF&text_color=C9D4EA&rank_icon=github" alt="Estatísticas do GitHub de AllanMax-dev">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AllanMax-dev&layout=compact&hide=html,css&langs_count=6&hide_border=true&locale=pt-br&bg_color=0E1528&title_color=FFB547&text_color=C9D4EA" alt="Linguagens mais usadas por AllanMax-dev">
+  <a href="https://github.com/AllanMax-dev/AllanMax-dev/tree/meu-perfil/clickfenix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-clickfenix.svg"><img src="assets/cards/light/projeto-clickfenix.svg" width="100%" alt="ClickFênix: sistema de gestão multiempresa com Django, PostgreSQL e HTMX"></picture></a>
 </p>
 
-## 🧭 Trajetória
+<p align="center">
+  <a href="https://github.com/AllanMax-dev/Bootcamp-Databricks-Capgemini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-databricks.svg"><img src="assets/cards/light/projeto-databricks.svg" width="49%" alt="Databricks Challenge: pipeline de dados no Azure Databricks"></picture></a>
+  <a href="https://github.com/AllanMax-dev/rota-vital-mensageria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-mensageria.svg"><img src="assets/cards/light/projeto-mensageria.svg" width="49%" alt="Rota Vital mensageria: fila de guias com Amazon SQS"></picture></a>
+</p>
 
-<table>
-  <tr><td>💼 <b>Capgemini</b></td><td>Engenheiro de Dados Jr, desde out/2026</td></tr>
-  <tr><td>🏥 <b>IMIP</b></td><td>Estágio em Ciência de Dados, abr a out/2026</td></tr>
-  <tr><td>🏙️ <b>Porto Digital + Capgemini</b></td><td>Residência em ServiceNow, jan a jul/2026</td></tr>
-  <tr><td>🎓 <b>CESAR School</b></td><td>Análise e Desenvolvimento de Sistemas</td></tr>
-</table>
+<p align="center">
+  <a href="https://github.com/AllanMax-dev/rota-vital-serverless"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-serverless.svg"><img src="assets/cards/light/projeto-serverless.svg" width="49%" alt="Rota Vital serverless: função com AWS SAM e Lambda"></picture></a>
+  <a href="https://github.com/AllanMax-dev/controle-financeiro-pessoal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-financeiro.svg"><img src="assets/cards/light/projeto-financeiro.svg" width="49%" alt="Controle financeiro: app full stack com Next.js e PostgreSQL"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/allan-max-jrl/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/link-linkedin.svg"><img src="assets/cards/light/link-linkedin.svg" width="160" alt="LinkedIn"></picture></a>
+  <a href="https://github.com/AllanMax-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/link-github.svg"><img src="assets/cards/light/link-github.svg" width="160" alt="GitHub"></picture></a>
+  <a href="mailto:allanjlima4@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/link-gmail.svg"><img src="assets/cards/light/link-gmail.svg" width="160" alt="E-mail"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/rodape.svg"><img src="assets/cards/light/rodape.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>

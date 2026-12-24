@@ -1,0 +1,36 @@
+name: Atualiza cartões do perfil
+
+on:
+  schedule:
+    - cron: '23 5 * * *' # 02:23 em Recife
+  workflow_dispatch:
+  push:
+    branches: [meu-perfil]
+    paths: ['perfil/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualiza-perfil
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node perfil/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publica se algo mudou
+        run: |
+          git add perfil/data.json assets/cards
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: atualiza cartões do perfil'
+          git push
