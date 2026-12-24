@@ -26,10 +26,8 @@ export default {
   // Mesmo critério do README anterior: HTML e CSS fora da conta
   hideLanguages: ['HTML', 'CSS'],
 
-  // O primeiro ocupa a largura toda
   projects: [
-    { file: 'clickfenix', title: 'ClickFênix: sistema de gestão', text: ['ERP multiempresa: pedidos pelo celular, logística, financeiro e relatórios.'], tags: ['Django', 'PostgreSQL', 'HTMX', '3.059 testes'] },
-    { file: 'databricks', title: 'Databricks Challenge', text: ['Pipeline de dados no Azure Databricks,', 'do dado bruto à tabela pronta para análise.'], tags: ['Databricks', 'Delta Lake', 'SQL'] },
+    { file: 'clickfenix', title: 'ClickFênix: sistema de gestão', text: ['ERP multiempresa: pedidos pelo celular,', 'logística, financeiro e relatórios.'], tags: ['Django', 'PostgreSQL', 'HTMX', '3.059 testes'] },
     { file: 'mensageria', title: 'Rota Vital: mensageria', text: ['Fila de guias com a API do Amazon SQS,', 'confirmação após processar e DLQ.'], tags: ['Python', 'boto3', 'SQS', 'Docker'] },
     { file: 'serverless', title: 'Rota Vital: serverless', text: ['Função POST /guias com AWS SAM e Lambda,', 'contrato documentado e testes.'], tags: ['Python', 'AWS SAM', 'Lambda', 'pytest'] },
     { file: 'financeiro', title: 'Controle financeiro', text: ['App full stack com auditoria por pessoa', 'e controle de versão entre dispositivos.'], tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma'] },

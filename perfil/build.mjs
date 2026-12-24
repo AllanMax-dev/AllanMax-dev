@@ -252,8 +252,8 @@ function streak(t) {
   return card(t, 840, 234, `${num(total)} ${label}. Sequência atual: ${dias(current)}. Maior sequência: ${dias(best.n)}`, out)
 }
 
-function project(t, p, wide) {
-  const W = wide ? 840 : 416, H = wide ? 116 : 136, rand = rng(p.file)
+function project(t, p) {
+  const W = 416, H = 136, rand = rng(p.file)
   let out = `<path d="${sq(24, 22, 11)}" fill="${t.accent}"/>` + text(44, 32, p.title, { size: 14, fill: t.text, weight: 700 })
   p.text.forEach((l, i) => { out += text(24, 58 + i * 18, l, { size: 11.5, fill: t.muted, cls: 'on', delay: 0.5 + i * 0.3 }) })
   let x = 24
@@ -262,7 +262,7 @@ function project(t, p, wide) {
     out += `<g class="on"${at(1.1 + i * 0.2)}><rect x="${x}" y="${H - 36}" width="${w}" height="21" rx="5" fill="${t.tile}" stroke="${t.border}"/>${text(r2(x + w / 2), H - 21.5, tag, { size: 11, fill: t.text, anchor: 'middle' })}</g>`
     x = r2(x + w + 8)
   })
-  const cols = wide ? 12 : 5, rows = wide ? 5 : 2 // mosaico no canto
+  const cols = 5, rows = 2 // mosaico no canto
   for (let c = 0; c < cols; c++) for (let r = 0; r < rows; r++) {
     const d = sq(W - 24 - (cols - c) * 14, 20 + r * 14, 11.5)
     out += `<path d="${d}" fill="${t.empty}"/>`
@@ -294,7 +294,7 @@ for (const [mode, t] of Object.entries(cfg.themes)) {
   mkdirSync(dir, { recursive: true })
   const files = {
     header: header(t), sobre: about(t), stack: stack(t, mode), stats: stats(t), linguagens: languages(t), sequencia: streak(t), rodape: footer(t),
-    ...Object.fromEntries(cfg.projects.map((p, i) => [`projeto-${p.file}`, project(t, p, i === 0)])),
+    ...Object.fromEntries(cfg.projects.map((p) => [`projeto-${p.file}`, project(t, p)])),
     ...Object.fromEntries(cfg.links.map(([k, l]) => [`link-${k}`, link(t, k, l)])),
   }
   for (const [name, svg] of Object.entries(files)) writeFileSync(new URL(`${name}.svg`, dir), svg)

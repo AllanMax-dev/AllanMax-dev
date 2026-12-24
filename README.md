@@ -22,11 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AllanMax-dev/AllanMax-dev/tree/meu-perfil/clickfenix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-clickfenix.svg"><img src="assets/cards/light/projeto-clickfenix.svg" width="100%" alt="ClickFênix: sistema de gestão multiempresa com Django, PostgreSQL e HTMX"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AllanMax-dev/Bootcamp-Databricks-Capgemini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-databricks.svg"><img src="assets/cards/light/projeto-databricks.svg" width="49%" alt="Databricks Challenge: pipeline de dados no Azure Databricks"></picture></a>
+  <a href="https://github.com/AllanMax-dev/AllanMax-dev/tree/meu-perfil/clickfenix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-clickfenix.svg"><img src="assets/cards/light/projeto-clickfenix.svg" width="49%" alt="ClickFênix: sistema de gestão multiempresa com Django, PostgreSQL e HTMX"></picture></a>
   <a href="https://github.com/AllanMax-dev/rota-vital-mensageria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dark/projeto-mensageria.svg"><img src="assets/cards/light/projeto-mensageria.svg" width="49%" alt="Rota Vital mensageria: fila de guias com Amazon SQS"></picture></a>
 </p>
 
